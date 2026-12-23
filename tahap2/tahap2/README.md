@@ -93,36 +93,7 @@ Login sebagai `root` (tanpa sandi) atau `medic` / `medic`. Banner login memuat t
 
 ## Pengujian
 
-Di dalam QEMU:
 
-```bash
-# layanan otomatis dan modul termuat
-lsmod
-dmesg | grep medicos
-cat /var/log/medicos-diag.log
-
-# modifikasi kernel B1
-cat /proc/medicos_topmem
-procmem_test
-
-# paket kunci
-strace -c ls
-htop
-smartctl --version
-tcpdump --version
-```
-
-Contoh keluaran `/proc/medicos_topmem`:
-
-```text
-MedicOS: 5 proses dengan memori terbesar (RSS)
-token: <TOKEN>
-No   PID     RSS(kB)    Nama
-1    142     3120       htop
-...
-```
-
-Ubah jumlah proses lewat parameter modul: `rmmod medicos_procmem; modprobe medicos_procmem n=8 token=<TOKEN>`.
 
 ## Mengurangi Kernel (menuconfig)
 
