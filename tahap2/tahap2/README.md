@@ -1,6 +1,6 @@
 # MedicOS Tahap 2: Buildroot ARM64 (Topik 4)
 
-Sistem rescue minimal berbasis **Buildroot** yang berjalan di **QEMU ARM64**, dengan **BusyBox init**. Termasuk satu modifikasi kernel **B1**: modul `medicos_procmem` yang membuat entri `/proc/medicos_topmem` berisi N proses dengan memori (RSS) terbesar.
+
 
 > Hasil build Tahap 2 berupa **image** (`Image` + `rootfs.ext4`), bukan ISO. Cara menjalankannya lewat `run.sh`.
 
