@@ -12,7 +12,7 @@ Sistem rescue minimal berbasis **Buildroot** yang berjalan di **QEMU ARM64**, de
 | Paket kunci | strace, htop, smartmontools, tcpdump |
 | Modifikasi kernel | B1: modul `/proc` N proses dengan memori terbesar |
 | Arsitektur | ARM64 (`qemu_aarch64_virt`) |
-| Init | BusyBox init |
+| Init | BusyBox init 
 
 ## Isi Proyek
 
