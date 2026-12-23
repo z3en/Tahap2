@@ -62,8 +62,8 @@ Ganti `<VERSI>` dengan versi dari dosen. Opsional, unduh semua sumber dulu supay
 cd ~/buildroot && make qemu_aarch64_virt_defconfig && make source
 ```
 
-### 3. Ambil repositori dan isi token
-
+### 3. Ambil Repositori dan isi token
+ 
 ```bash
 cd ~
 git clone <URL repositori kelompok>
