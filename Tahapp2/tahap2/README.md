@@ -14,7 +14,7 @@ Sistem rescue minimal berbasis **Buildroot** yang berjalan di **QEMU ARM64**, de
 | Arsitektur | ARM64 (`qemu_aarch64_virt`) |
 | Init | BusyBox init |
 
-## Isi Proyek
+#
 
 ```text
 tahap2/
