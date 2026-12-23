@@ -1,0 +1,10 @@
+config BR2_PACKAGE_MEDICOS_PROCMEM
+	bool "medicos-procmem"
+	depends on BR2_LINUX_KERNEL
+	help
+	  Modul kernel MedicOS (B1): entri /proc/medicos_topmem yang
+	  menampilkan N proses dengan memori (RSS) terbesar beserta
+	  token unik kelompok.
+
+comment "medicos-procmem needs a Linux kernel to be built"
+	depends on !BR2_LINUX_KERNEL

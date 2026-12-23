@@ -1,0 +1,7 @@
+
+==================================================
+  MedicOS Rescue | Buildroot ARM64 | BusyBox init
+  Token kelompok : @TOKEN@
+  Login          : root (tanpa sandi) atau medic / medic
+==================================================
+

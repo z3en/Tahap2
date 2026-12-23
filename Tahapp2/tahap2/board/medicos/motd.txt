@@ -1,0 +1,10 @@
+ __  __          _ _       ___  ____  
+|  \/  | ___  __| (_) ___ / _ \/ ___| 
+| |\/| |/ _ \/ _` | |/ __| | | \___ \ 
+| |  | |  __/ (_| | | (__| |_| |___) |
+|_|  |_|\___|\__,_|_|\___|\___/|____/ 
+
+  Selamat datang di MedicOS Rescue
+  Diagnostik | Rescue | Recovery
+  Token kelompok : @TOKEN@
+

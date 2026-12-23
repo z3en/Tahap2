@@ -1,0 +1,5 @@
+config BR2_PACKAGE_MEDICOS_PROCMEM_TEST
+	bool "medicos-procmem-test"
+	select BR2_PACKAGE_MEDICOS_PROCMEM
+	help
+	  Program uji user space untuk /proc/medicos_topmem.
