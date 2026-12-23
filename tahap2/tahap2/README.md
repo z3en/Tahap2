@@ -72,7 +72,15 @@ cd <repo>/tahap2
 ```
 
 ### 4. Build
+Kalau muncul `Permission denied`, jalankan dulu `chmod +x build.sh run.sh scripts/*.sh` (berkas yang diunggah lewat web GitHub kehilangan izin eksekusi).
 
+```bash
+BR_DIR=~/buildroot ./build.sh
+```
+
+Build pertama memakan waktu sekitar 1 sampai 2 jam dan butuh internet. Pada build pertama, `configs/medicos_defconfig` dibuat otomatis (hasil `make savedefconfig`). **Commit berkas itu ke Git**, supaya build berikutnya dan anggota lain memakai konfigurasi yang sama.
+
+Hasilnya di `~/buildroot/output/images/`: `Image` (kernel) dan `rootfs.ext4` (root filesystem).
 
 
 ### 5. Jalankan di QEMU
