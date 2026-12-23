@@ -1,2 +1,0 @@
-source "$BR2_EXTERNAL_MEDICOS_PATH/package/medicos-procmem/Config.in"
-source "$BR2_EXTERNAL_MEDICOS_PATH/package/medicos-procmem-test/Config.in"
